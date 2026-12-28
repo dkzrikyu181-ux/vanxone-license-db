@@ -1,6 +1,4 @@
 {
-  "users": [
-    { "number": "6285288025411", "expired": "2026-12-31" },
-    { "number": "6285288025411", "expired": "permanent" }
-  ]
+  "payload": "eyJ2ZXJzaW9uIjoxLCJwcm9kdWN0IjoidmFueG9uZSIsImlzc3VlZEF0IjoiMjAyNi0xMi0yOFQwMDowNTowMS45MzRaIiwibnVtYmVycyI6W119",
+  "signature": "1aaoaVBifY4PLIlVHMy/Nos053xqdQgsQRMdyfIT8Vx3CkhCvaMW20IbwdOH53IrysOXmpuqTzrDXOZbGpU4CA=="
 }
